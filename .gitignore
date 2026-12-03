@@ -1,0 +1,6 @@
+.env
+.ven/
+.venv/
+__pycache__/
+data/*results.json
+data/top10.*

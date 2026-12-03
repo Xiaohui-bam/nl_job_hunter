@@ -1,0 +1,923 @@
+[
+  {
+    "key": "glassdoor:1010343181365",
+    "job": {
+      "id": "gd-1010343181365",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343181365",
+      "job_url_direct": null,
+      "title": "Data Scientist",
+      "company": "Dustin",
+      "location": "Nijmegen, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": null,
+      "salary_source": null,
+      "interval": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "organic",
+      "emails": "Lauren.Munoz@dustin.com",
+      "description": "Join Dustin's central Data Science team and help shape how data and AI create value across the organization. In this role, you will combine machine learning, predictive analytics, generative AI, and emerging agentic technologies to solve complex business challenges, support better decision-making, and deliver solutions with measurable impact. Working across multiple business areas and AI initiatives, you will have the opportunity to influence both today's data-driven capabilities and the next generation of AI-powered innovation.\n\n**This is what makes the position as Data Scientist unique**\n\n* Work at the intersection of data science and AI, combining predictive analytics, machine learning, generative AI, and AI agents to solve real business challenges and create measurable impact.\n* Own the complete lifecycle of AI and analytics solutions, from model development through deployment, while contributing to the next generation of AI-powered capabilities.\n* Join a collaborative team that values experimentation, knowledge sharing, and autonomy, giving you the freedom to innovate and shape how AI is applied across Dustin. As part of Dustin's central Data Science team, you will work across multiple business areas and AI initiatives, influencing how data and AI create value throughout the organization.\n\nWhat makes this team unique is its broad impact across Dustin. As the company's central data science function, the team works across commercial, marketing, and operational initiatives, combining data science, analytics, and AI engineering expertise to solve complex business challenges. Led by Carl Command, the team plays a key role in advancing machine learning, AI, and emerging agentic solutions, giving team members the opportunity to influence how data and AI create value across the organization.\n\nMy name is Carl Command, and I am the Head of Analytics at Dustin. As a leader, I value collaboration, curiosity, and ownership, and I am passionate about building a team where talented people can solve meaningful business challenges together while continuing to develop their skills and expertise.\n\n**Your role & influence as Data Scientist**  \n  \n*Responsibility*: You will be given responsibility for developing and delivering data science and applied AI solutions, taking ownership from identifying business opportunities and building predictive models to deploying scalable solutions that create measurable value across the organization.  \n  \n*Collaboration*: Together with your team, you take care of developing and scaling data-driven and AI-powered solutions that improve decision-making, optimize business processes, and drive operational efficiency. You'll work closely not only with your immediate team members but also with departments across Analytics & AI, Commercial, Operations, and IT.\n\n*Core activities:*\n\n* Develop Data Science Solutions: Build predictive models, forecasting solutions, and advanced analytics to solve complex business challenges and generate actionable insights.\n* Explore and Apply AI Technologies: Develop practical applications using machine learning, generative AI, LLMs, and AI agents to improve decision-making and business processes.\n* Deliver End-to-End Solutions: Partner with stakeholders across the business to translate needs into scalable data and AI solutions, from experimentation and development through to deployment and continuous improvement.\n\n**Benefits of joining Dustin**  \n  \nWe believe there's more to Dustin than just the benefits listed here. You'll fully understand this once you're with us. Curious? Our Life at Dustin page has you covered.\n\n**You can find more of our benefits below in the vacancy.**\n\n**This is what we imagine you bring**\n\nWe envision you as a curious and driven individual who enjoys solving complex business challenges through data science, machine learning, and AI while turning insights into practical business value.\n\nAdditionally, it's important that:\n\n* You have a bachelor's degree level of working and thinking.\n* Experience with developing data science, machine learning, or applied AI solutions in a business environment.\n* Experience working with stakeholders to translate business needs into scalable data-driven solutions.\n* Technical skills: Strong skills in Python, SQL, statistics, and machine learning, combined with experience working with data platforms such as Databricks and Azure. Familiarity with LLMs, RAG, generative AI, and AI frameworks is considered highly valuable.\n* Nice to have**:** Exposure to machine learning solutions in production environments, such as customer-facing applications, pricing optimization, or other real-time business use cases.\n\nTo ensure a fair recruitment process free from unconscious bias, we handle your application anonymously and do not accept cover letters. Please refrain from sending one, so that the selection is based solely on professional competencies. We expect the following steps in the recruitment process:\n\n* Telephone screening Lauren Munoz, Talent Acquisition Partner.\n\n* 1st interview with Carl Command, hiring manager.\n* 2nd interview: case and technical interview with hiring manager and colleague.\n* Background check.\n\nFor questions about the position, please contact the recruiter Lauren Munoz via e-mail: Lauren.Munoz@dustin.com",
+      "company_industry": "IT-ondersteuning",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE3078384.htm",
+      "company_logo": "https://media.glassdoor.com/sql/3078384/dustin-squarelogo-1630322202320.png",
+      "company_url_direct": "https://www.dustingroup.com/en/careers",
+      "company_addresses": "Nacka, Zweden",
+      "company_num_employees": "1001 tot 5000 werknemers",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": "Dustin is a leading online based IT partner in the Nordics and the Benelux. We help our customers to stay in the forefront by providing them with the right IT solution for their needs.\n\nWe offer approximately 280,000 products with related services to companies, the public sector and private individuals. Sales for the financial year 2023/24 amounted to approximately SEK 21.5 billion and more than 90 per cent of the revenues came from the corporate market.\n\nDustin has approximately 2,300 employees who are passionate about and believe in technology and the possibilities it offers. The company has been listed on Nasdaq Stockholm since 2015 with headquarters in Nacka Strand just outside central Stockholm.",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 3.3,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010343181365",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343181365",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343181365",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Databricks",
+        "Azure",
+        "LLMs",
+        "RAG",
+        "Generative AI",
+        "AI agents",
+        "Forecasting/predictive modeling",
+        "Stakeholder management"
+      ],
+      "responsibilities": [
+        "Build predictive models, forecasting and advanced analytics",
+        "Develop applications using ML, generative AI, LLMs and AI agents",
+        "Own end-to-end lifecycle from experimentation to deployment",
+        "Translate stakeholder needs into scalable data/AI solutions",
+        "Collaborate with Analytics & AI, Commercial, Operations and IT"
+      ],
+      "seniority": "unknown",
+      "salary": "unknown"
+    },
+    "deterministic": {
+      "score": 60.0,
+      "matched_keywords": [
+        "Python",
+        "SQL",
+        "Databricks",
+        "RAG"
+      ],
+      "covered_required_skills": [
+        "Python",
+        "SQL",
+        "Databricks",
+        "RAG"
+      ]
+    },
+    "semantic": {
+      "score": 85,
+      "rationale": "Data Scientist role combining ML, predictive analytics and GenAI/LLM/RAG. Strong overlap: candidate has Python, SQL, scikit-learn, Databricks, LangChain, RAG, AWS Bedrock and LLM-powered reporting automation plus anomaly detection experience over 4 years. Matches a target role directly. Minor gaps: Azure (candidate is AWS-focused), forecasting/agentic AI not explicitly evidenced; on-site Nijmegen rather than Amsterdam.",
+      "gaps": [
+        "Azure experience not evidenced (AWS instead)",
+        "Forecasting/pricing optimization not explicitly evidenced",
+        "AI agents experience not explicitly evidenced",
+        "Location Nijmegen, not Amsterdam"
+      ]
+    },
+    "final_score": 70.0
+  },
+  {
+    "key": "glassdoor:1010342675708",
+    "job": {
+      "id": "gd-1010342675708",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342675708",
+      "job_url_direct": null,
+      "title": "Make societal impact as a Machine Learning Engineer",
+      "company": "KickstartAI",
+      "location": "Amsterdam, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": null,
+      "interval": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "sponsored",
+      "emails": null,
+      "description": "**Werk mee aan AI-innovaties die Nederland sterker maken**\n\n* Zet je ML-expertise in voor projecten met directe maatschappelijke impact\n* Word onderdeel van de grootste AI-community van Nederland\n* Werk met AI-teams van de meest toonaangevende Nederlandse organisaties\n\nVan het voorspellen van spoedzorg en beddencapaciteit in ziekenhuizen tot het voorkomen van voedselverspilling in de luchtvaart waarbij jaarlijks duizenden kilo’s eten worden bespaard: AI verandert hoe Nederland werkt. Bij KickstartAI versnellen we de adoptie van AI in Nederland door te werken aan urgente maatschappelijke vraagstukken. Onze AI-projecten hebben directe impact op gezondheid, duurzaamheid en de kwaliteit van leven in Nederland.\n\n**Jouw unieke rol in het Nederlandse AI-ecosysteem**  \nAls Machine Learning Engineer werk je samen met het team aan het oplossen van complexe problemen en draag je bij aan de adoptie van AI in Nederland door ML-oplossingen te ontwikkelen en implementeren bij onze partners. Je neemt eigenaarschap over je werk en weet hoe je ML-methoden creatief kunt aanpassen en toepassen op real-world uitdagingen.\n\nJe werkt nauw samen met Machine Learning Project Managers en engineers, zowel binnen KickstartAI als bij onze partnerbedrijven, om ervoor te zorgen dat je technische oplossingen bijdragen aan duurzame impact. Door je groeiende expertise kun je junior collega's begeleiden en draag je actief bij aan het verbeteren van de best practices binnen het team.\n\n**Dit ga je doen als Machine Learning Engineer**  \nJe bent verantwoordelijk voor het ontwerpen, bouwen en onderhouden van schaalbare machine learning-oplossingen die aansluiten bij de behoeften van onze partners. Dit omvat de volledige levenscyclus van ML-projecten: van data engineering en modelontwikkeling tot experimenten, implementatie en monitoring. Daarnaast richt je je op het implementeren van MLOps-best practices en werk je aan projecten met directe maatschappelijke impact. Als onderdeel van projecten organiseer je of neem je deel aan 3-weken durende *Challenges:* sessies waarin ideeën snel worden omgezet in werkbare AI-oplossingen met engineers van onze partner bedrijven – geen vrijblijvende hackathon, maar een gestructureerd proces met een duidelijke impact. Door actief kennis te delen, draag je bij aan de adoptie van AI binnen onze partnerbedrijven en de bredere AI-community. Concreet ga je:\n\n* Beheren van de volledige ML-levenscyclus: van data engineering en modelontwikkeling tot experimenten, implementatie en monitoring in productie.\n* Implementeren van MLOps-best practices om betrouwbare en efficiënte ML-systemen op te zetten.\n* Werken aan projecten met directe maatschappelijke impact binnen sectoren zoals gezondheidszorg, duurzaamheid en logistiek.\n* Actief kennis delen binnen de AI-community en bijdragen aan de adoptie van AI bij partnerbedrijven.\n\n**Dit zoeken wij**  \nWij geloven dat een sterk team bestaat uit diverse achtergronden. Of je nu uit de econometrie, computer science of software engineering komt: als jij code kunt omzetten in impact, nodigen we je uit om te solliciteren.\n\n* Je hebt 2+ jaar aantoonbare werkervaring met het ontwikkelen van datagedreven oplossingen.\n* Je hebt uitstekende programmeervaardigheden in Python.\n* Je bent een 'T-shaped' engineer. Je hebt een brede interesse, maar blinkt uit in een specifiek domein (Software engineering/MLOps/Data Science/Computer Vision/GenAI).\n* Je kunt technische concepten helder uitleggen aan niet-technische stakeholders en denkt mee over de business impact.\n* Je bent bekend met ten minste één cloud platform(Azure/AWS/GCP). Ervaring met Tensorflow/Pytorch, Kubernetes, Docker is een pre, maar nieuwsgierigheid en leergierigheid zijn belangrijker.\n\n**Dit krijg je ervoor terug**  \nBij KickstartAI krijg je een technisch uitdagende rol waarin je werkt aan AI-innovaties die Nederland versterken. Je wordt onderdeel van de grootste AI-community in Nederland (7.500+ professionals) en werkt met de nieuwste technologieën. We bieden een plek waar je op het hoogste niveau aan complexe AI-vraagstukken werkt, samen leert en innoveert.\n\n* Competitief salarispakket met 15% pensioenbijdrage en 8% vakantiegeld.\n* 26 vakantiedagen.\n* 26 weken volledig doorbetaald ouderschapsverlof vanaf de geboortedatum, op te nemen in één aaneengesloten periode.\n* Hybride werken: 2 dagen thuis, 3 dagen op kantoor/bij de klant.\n* €1.000 jaarlijks opleidingsbudget en toegang tot TechDays en toonaangevende conferenties.\n* 10% van je tijd voor experimenten en eigen projecten.\n* Nieuwe MacBook Pro met alle premium AI-tools.\n* Moderne werkplek bij Tech hub NEXT Delft.\n* €50 maandelijks Alleo-budget voor activiteiten.\n* €20 telefoonvergoeding en €65 onkostenvergoeding per maand.\n* €0,23/km reiskostenvergoeding of een OV Vrij-abonnement met NS-fiets.\n* 12 maanden contract met zicht op vast dienstverband.\n\n**Klaar om samen met ons AI in Nederland naar een hoger niveau te tillen?**  \nWe horen graag van je! Stuur je CV en een korte motivatie waarom jij de ideale kandidaat bent voor deze rol.\n\nArbeidsvoorwaarden:\n\n* Aanvullend pensioen\n* Budget voor professionele ontwikkeling\n* Flexibele werkuren\n* Pensioen\n* Reiskostenvergoeding\n* Telefoon van de zaak\n* Werk vanuit huis\n\nWerklocatie: Hybride werken in Amsterdam",
+      "company_industry": "Software development",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE8508255.htm",
+      "company_logo": "https://media.glassdoor.com/sql/8508255/kickstart-ai-squareLogo-1679578303129.png",
+      "company_url_direct": "https://www.kickstartai.org/",
+      "company_addresses": "Delft, Nederland",
+      "company_num_employees": "1 tot 50 werknemers",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": null,
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 4.5,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342675708",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342675708",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342675708",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "Machine learning",
+        "MLOps",
+        "Data engineering",
+        "Cloud platform (Azure/AWS/GCP)",
+        "Stakeholder communication",
+        "TensorFlow/PyTorch (nice to have)",
+        "Docker/Kubernetes (nice to have)"
+      ],
+      "responsibilities": [
+        "Own full ML lifecycle from data engineering to production monitoring",
+        "Implement MLOps best practices",
+        "Deliver ML solutions with partner organisations in healthcare, sustainability, logistics",
+        "Run/participate in 3-week AI Challenges",
+        "Share knowledge and mentor junior colleagues"
+      ],
+      "seniority": "mid-level",
+      "salary": "unknown"
+    },
+    "deterministic": {
+      "score": 47.5,
+      "matched_keywords": [
+        "Python"
+      ],
+      "covered_required_skills": [
+        "Python"
+      ]
+    },
+    "semantic": {
+      "score": 80,
+      "rationale": "Strong match: the candidate's 4 years of experience exceed the 2+ year requirement. They have strong Python, AWS (Bedrock), PySpark/Databricks data engineering, scikit-learn and GenAI/RAG skills, and the target role is ML Engineer. The role is hybrid in Amsterdam, a preferred location.",
+      "gaps": [
+        "MLOps/production deployment not evidenced",
+        "Docker/Kubernetes",
+        "TensorFlow/PyTorch",
+        "Dutch language may be expected"
+      ]
+    },
+    "final_score": 60.5
+  },
+  {
+    "key": "glassdoor:1010342676136",
+    "job": {
+      "id": "gd-1010342676136",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342676136",
+      "job_url_direct": null,
+      "title": "Make societal impact as a Machine Learning Engineer",
+      "company": "KickstartAI",
+      "location": "Delft, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": null,
+      "interval": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "sponsored",
+      "emails": null,
+      "description": "**Werk mee aan AI-innovaties die Nederland sterker maken**\n\n* Zet je ML-expertise in voor projecten met directe maatschappelijke impact\n* Word onderdeel van de grootste AI-community van Nederland\n* Werk met AI-teams van de meest toonaangevende Nederlandse organisaties\n\nVan het voorspellen van spoedzorg en beddencapaciteit in ziekenhuizen tot het voorkomen van voedselverspilling in de luchtvaart waarbij jaarlijks duizenden kilo’s eten worden bespaard: AI verandert hoe Nederland werkt. Bij KickstartAI versnellen we de adoptie van AI in Nederland door te werken aan urgente maatschappelijke vraagstukken. Onze AI-projecten hebben directe impact op gezondheid, duurzaamheid en de kwaliteit van leven in Nederland.\n\n**Jouw unieke rol in het Nederlandse AI-ecosysteem**  \nAls Machine Learning Engineer werk je samen met het team aan het oplossen van complexe problemen en draag je bij aan de adoptie van AI in Nederland door ML-oplossingen te ontwikkelen en implementeren bij onze partners. Je neemt eigenaarschap over je werk en weet hoe je ML-methoden creatief kunt aanpassen en toepassen op real-world uitdagingen.\n\nJe werkt nauw samen met Machine Learning Project Managers en engineers, zowel binnen KickstartAI als bij onze partnerbedrijven, om ervoor te zorgen dat je technische oplossingen bijdragen aan duurzame impact. Door je groeiende expertise kun je junior collega's begeleiden en draag je actief bij aan het verbeteren van de best practices binnen het team.\n\n**Dit ga je doen als Machine Learning Engineer**  \nJe bent verantwoordelijk voor het ontwerpen, bouwen en onderhouden van schaalbare machine learning-oplossingen die aansluiten bij de behoeften van onze partners. Dit omvat de volledige levenscyclus van ML-projecten: van data engineering en modelontwikkeling tot experimenten, implementatie en monitoring. Daarnaast richt je je op het implementeren van MLOps-best practices en werk je aan projecten met directe maatschappelijke impact. Als onderdeel van projecten organiseer je of neem je deel aan 3-weken durende *Challenges:* sessies waarin ideeën snel worden omgezet in werkbare AI-oplossingen met engineers van onze partner bedrijven – geen vrijblijvende hackathon, maar een gestructureerd proces met een duidelijke impact. Door actief kennis te delen, draag je bij aan de adoptie van AI binnen onze partnerbedrijven en de bredere AI-community. Concreet ga je:\n\n* Beheren van de volledige ML-levenscyclus: van data engineering en modelontwikkeling tot experimenten, implementatie en monitoring in productie.\n* Implementeren van MLOps-best practices om betrouwbare en efficiënte ML-systemen op te zetten.\n* Werken aan projecten met directe maatschappelijke impact binnen sectoren zoals gezondheidszorg, duurzaamheid en logistiek.\n* Actief kennis delen binnen de AI-community en bijdragen aan de adoptie van AI bij partnerbedrijven.\n\n**Dit zoeken wij**  \nWij geloven dat een sterk team bestaat uit diverse achtergronden. Of je nu uit de econometrie, computer science of software engineering komt: als jij code kunt omzetten in impact, nodigen we je uit om te solliciteren.\n\n* Je hebt 2+ jaar aantoonbare werkervaring met het ontwikkelen van datagedreven oplossingen.\n* Je hebt uitstekende programmeervaardigheden in Python.\n* Je bent een 'T-shaped' engineer. Je hebt een brede interesse, maar blinkt uit in een specifiek domein (Software engineering/MLOps/Data Science/Computer Vision/GenAI).\n* Je kunt technische concepten helder uitleggen aan niet-technische stakeholders en denkt mee over de business impact.\n* Je bent bekend met ten minste één cloud platform(Azure/AWS/GCP). Ervaring met Tensorflow/Pytorch, Kubernetes, Docker is een pre, maar nieuwsgierigheid en leergierigheid zijn belangrijker.\n\n**Dit krijg je ervoor terug**  \nBij KickstartAI krijg je een technisch uitdagende rol waarin je werkt aan AI-innovaties die Nederland versterken. Je wordt onderdeel van de grootste AI-community in Nederland (7.500+ professionals) en werkt met de nieuwste technologieën. We bieden een plek waar je op het hoogste niveau aan complexe AI-vraagstukken werkt, samen leert en innoveert.\n\n* Competitief salarispakket met 15% pensioenbijdrage en 8% vakantiegeld.\n* 26 vakantiedagen.\n* 26 weken volledig doorbetaald ouderschapsverlof vanaf de geboortedatum, op te nemen in één aaneengesloten periode.\n* Hybride werken: 2 dagen thuis, 3 dagen op kantoor/bij de klant.\n* €1.000 jaarlijks opleidingsbudget en toegang tot TechDays en toonaangevende conferenties.\n* 10% van je tijd voor experimenten en eigen projecten.\n* Nieuwe MacBook Pro met alle premium AI-tools.\n* Moderne werkplek bij Tech hub NEXT Delft.\n* €50 maandelijks Alleo-budget voor activiteiten.\n* €20 telefoonvergoeding en €65 onkostenvergoeding per maand.\n* €0,23/km reiskostenvergoeding of een OV Vrij-abonnement met NS-fiets.\n* 12 maanden contract met zicht op vast dienstverband.\n\n**Klaar om samen met ons AI in Nederland naar een hoger niveau te tillen?**  \nWe horen graag van je! Stuur je CV en een korte motivatie waarom jij de ideale kandidaat bent voor deze rol.\n\nArbeidsvoorwaarden:\n\n* Aanvullend pensioen\n* Budget voor professionele ontwikkeling\n* Flexibele werkuren\n* Pensioen\n* Reiskostenvergoeding\n* Telefoon van de zaak\n* Werk vanuit huis\n\nWerklocatie: Hybride werken in Delft",
+      "company_industry": "Software development",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE8508255.htm",
+      "company_logo": "https://media.glassdoor.com/sql/8508255/kickstart-ai-squareLogo-1679578303129.png",
+      "company_url_direct": "https://www.kickstartai.org/",
+      "company_addresses": "Delft, Nederland",
+      "company_num_employees": "1 tot 50 werknemers",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": null,
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 4.5,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342676136",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342676136",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342676136",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "Machine learning",
+        "MLOps",
+        "Data engineering",
+        "Cloud platform (Azure/AWS/GCP)",
+        "Stakeholder communication",
+        "TensorFlow/PyTorch (nice to have)",
+        "Docker/Kubernetes (nice to have)"
+      ],
+      "responsibilities": [
+        "Own full ML lifecycle from data engineering to production monitoring",
+        "Implement MLOps best practices",
+        "Deliver ML solutions with partner organisations in healthcare, sustainability, logistics",
+        "Run/participate in 3-week AI Challenges",
+        "Share knowledge and mentor junior colleagues"
+      ],
+      "seniority": "mid-level",
+      "salary": "unknown"
+    },
+    "deterministic": {
+      "score": 47.5,
+      "matched_keywords": [
+        "Python"
+      ],
+      "covered_required_skills": [
+        "Python"
+      ]
+    },
+    "semantic": {
+      "score": 78,
+      "rationale": "Strong match: the candidate's 4 years of data-driven work exceed the 2+ year requirement. They have strong Python, AWS (Bedrock), Databricks/PySpark data engineering, scikit-learn and GenAI/RAG experience, which fits a T-shaped DS/GenAI profile, and the target role is Machine Learning Engineer. The role is hybrid in Delft, which is in the Netherlands but not Amsterdam.",
+      "gaps": [
+        "MLOps/production deployment not evidenced",
+        "Docker/Kubernetes",
+        "TensorFlow/PyTorch",
+        "Dutch language may be expected"
+      ]
+    },
+    "final_score": 59.7
+  },
+  {
+    "key": "glassdoor:1010343259360",
+    "job": {
+      "id": "gd-1010343259360",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343259360",
+      "job_url_direct": null,
+      "title": "Data Scientist",
+      "company": "Transavia",
+      "location": "Hoofddorp, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 4200.0,
+      "max_amount": 6700.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "organic",
+      "emails": "recruitment@transavia.com",
+      "description": "36-40 uur, Hoofddorp\n\n**Word Data Scientist bij Transavia**\n\nAls Data Scientist bij Transavia ontwikkel je een brede range aan advanced analytics- en ML/AI-oplossingen: van recommenders tot forecastingmodellen en decision support tools. Heb jij een passie voor slimme modellen en optimalisatiestrategieën? Wil jij de business slimmer laten werken en klanten beter bedienen met data-oplossingen? Dan zijn we op zoek naar jou!\n\n**Wat ga je doen?**  \nIn jouw nieuwe baan als Data Scientist werk je aan AI-, machinelearning- en optimalisatieoplossingen voor verschillende domeinen binnen Transavia, zoals operationele planning & scheduling, technische dienst, het operations control center en marketing & sales.\n\n**En je doet nog veel meer, zoals:**\n\n* Samen met een Data Analyst en/of Engineer de doelen van het AI-/machinelearningproduct vertalen naar data(kwaliteits)vereisten en een opzet voor een experiment, prototype of release;\n* Samen met Data Engineers de data- en machine learning-pipelines ontwikkelen om modellen in productie te brengen in onze Azure-cloudomgeving;\n* Delen van (tussen)resultaten via visuals en dashboards;\n* Werken aan AI-/machinelearningoplossingen van A tot Z: van concept tot implementatie en monitoring.\n\n**Waar land je?**\n\nJe zal landen binnen de afdeling Strategy, Data & Intelligence (SDI). Binnen deze afdeling vormen we een belangrijke schakel tussen business en analytics en begeleiden we Transavia naar een meer datagedreven cultuur. We leiden de transformatie naar datagedreven werken, adviseren afdelingen aan de hand van informatie en inzichten, en ontwikkelen data- en AI-oplossingen voor klanten en medewerkers van Transavia. SDI bestaat uit drie verschillende teams met elk een eigen focus. We zoeken een Data Scientist voor het team dat zich richt op de operationele crew- en flightprocessen.\n\nNaast Data Scientists bestaan de teams uit Data Engineers, Data Analysts, Team Leads en Expert Leads. Je zult veel samenwerken met jouw SDI-collega’s, de business en onze (data)collega’s bij Transavia Frankrijk.\n\n**Dit krijg jij**\n\n* Bruto maandsalaris tussen €4.200,- en €6.700,- op basis van een 40-urige werkweek;\n* Vakantietoeslag van 8% en een eindejaarsuitkering van 8,33%;\n* Reiskostenvergoeding;\n* Persoonlijk budget om te werken aan jouw vitaliteit, bijvoorbeeld voor je sportabonnement, fiets of thuiswerkmateriaal;\n* Je start met 26 vakantiedagen op basis van een 40-urige werkweek.\n\nDaarnaast bieden wij je ook nog:\n\n* Volop mogelijkheden om je te ontwikkelen. Via onze eigen Learning Hub kun je samen met je collega’s (online) trainingen volgen ten behoeve van je persoonlijke ontwikkeling;\n* (Team)coaching;\n* Flexibele werktijden en de mogelijkheid om een deel van je werkweek op kantoor en een deel vanuit huis te werken;\n* De optie om jaarlijks één erkende religieuze feestdag in te ruilen voor een niet-erkende religieuze feestdag;\n* Mogelijkheid tot deelname aan ‘Young Transavia’;\n* Last but not least; met onze IPB-regeling vlieg je tegen aantrekkelijke tarieven (indien plaats beschikbaar)!\n\n**De juiste bagage als Data Scientist:**\n\n* Een afgeronde wo-opleiding in business analytics, econometrie of een andere data science-gerelateerde studie met een grote component (toegepaste) wiskunde;\n* Minimaal 3 jaar werkervaring als Data Scientist;\n* Kennis van advanced analytics, machine learning, statistiek, visualisatie, software engineering en modeluitleg;\n* Ervaring met AI/ML-best practices en gericht op continue kwaliteitsverbetering binnen het team;\n* Ervaring met Python (o.a. pandas, NumPy, scikit-learn, PySpark) of vergelijkbare talen en met MLOps en het in productie brengen van modellen;\n* Ervaring met SQL, Git, CLI en het werken in (Azure-)cloudomgevingen;\n* Kennis van de basisprincipes van operations research; diepgaandere kennis en/of praktische ervaring met optimalisatiemodellen is een pré;\n* Ervaring met het toepassen van GenAI binnen de Data Science-ontwikkelcyclus en/of het ontwikkelen en in productie brengen van GenAI-oplossingen is een pré;\n* In staat om businessvraagstukken te vertalen naar wiskundige/technische oplossingen;\n* Het vermogen om problemen en kansen te herkennen en data om te zetten in concreet en bruikbaar advies;\n* Goede communicatieve vaardigheden en een goede beheersing van de Nederlandse en Engelse taal in woord en geschrift, of de bereidheid om Nederlands te leren;\n* Open houding: je omarmt diversiteit;\n* Energie voor verandering: je krijgt een boost van verbeteren, samenwerken en resultaten behalen.\n\n**Over Transavia**\n\nSinds 1965 maken we vliegen toegankelijk voor iedereen. Onze passagiers genieten van een jaarlijkse vliegvakantie, familiebezoek in het buitenland en ontdekken nieuwe bestemmingen in Europa en Noord-Afrika. Dat doen we samen, met meer dan 3.000 collega’s. In de lucht in de cockpit en de cabine, en aan de grond bij de technische dienst en op kantoor. Met elkaar gaan we voor een goede reis, een écht goede reis. Nu en in de toekomst.\n\n**Ready for take-off?**\n\n* Upload je motivatie en cv via de sollicitatiebutton;\n* Binnen 2 weken hoor je of we je uitnodigen voor een gesprek;\n* De procedure bestaat uit 2 gesprekken;\n* Een technisch assessment is onderdeel van de procedure;\n* Klikt het van beide kanten? En kom je door de screening voor de (luchtvaart)veiligheidseisen? Welkom aan boord!\n\nHeb je vragen over deze vacature? Neem dan contact op met recruitment@transavia.com. Wij komen graag met jou in contact!\n\n*Bureaus: Dank je wel, maar we werven onze nieuwe collega graag zelf.*",
+      "company_industry": "Luchthavens, luchtvaartmaatschappijen en -diensten",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE33289.htm",
+      "company_logo": "https://media.glassdoor.com/sql/33289/transavia-squarelogo-1426743145078.png",
+      "company_url_direct": "https://www.transavia.fr",
+      "company_addresses": "Orly, Frankrijk",
+      "company_num_employees": "1001 tot 5000 werknemers",
+      "company_revenue": "100-500 miljoen USD",
+      "company_description": "Flying passengers to vacation spots throughout Europe, the Mediterranean, and North Africa, Transavia provides charter service (on behalf of tour operators) to about 75 destinations and low-cost scheduled service to more than 25 destinations. The carrier operates a fleet of about 30 Boeing 737s, primarily from Amsterdam but also from other airports in the Netherlands and from Paris. Along with providing transportation services, customers can arrange hotel accommodations and ground transportation (provided by partners) through Transavia's Web site. Transavia is a unit of Dutch national airline KLM, which in turn is part of Air France-KLM, Europe's largest airline company.",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 3.8,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010343259360",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343259360",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343259360",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python (pandas, NumPy, scikit-learn, PySpark)",
+        "SQL",
+        "Git",
+        "CLI",
+        "Azure cloud",
+        "MLOps / model deployment",
+        "Machine learning",
+        "Statistics",
+        "Visualisation / dashboards",
+        "Model explainability",
+        "Operations research basics (optimisation is a plus)",
+        "GenAI development (plus)",
+        "MSc in business analytics, econometrics or related",
+        "Dutch and English (or willingness to learn Dutch)"
+      ],
+      "responsibilities": [
+        "Develop AI/ML and optimisation solutions for operational planning, scheduling, maintenance, OCC and marketing",
+        "Translate AI/ML product goals into data quality requirements and experiment/prototype design",
+        "Build data and ML pipelines with Data Engineers to deploy models in Azure",
+        "Share results through visuals and dashboards",
+        "Own AI/ML solutions end to end from concept to monitoring"
+      ],
+      "seniority": "Mid-level (3+ years)",
+      "salary": "EUR 4,200 - 6,700 per month"
+    },
+    "deterministic": {
+      "score": 44.29,
+      "matched_keywords": [
+        "Python",
+        "SQL",
+        "PySpark",
+        "scikit-learn"
+      ],
+      "covered_required_skills": [
+        "SQL"
+      ]
+    },
+    "semantic": {
+      "score": 75,
+      "rationale": "Data Scientist role matching the target role. The candidate's 4 years meet the 3+ year requirement. There is strong skill overlap on Python, scikit-learn, PySpark, SQL and dashboards (Power BI). The candidate's data quality pipeline experience maps directly to translating goals into data quality requirements, and the LLM/RAG experience covers the GenAI bonus. Hoofddorp, Netherlands is in the preferred location. The main gaps are Azure (the candidate's cloud experience is AWS), unevidenced operations research/optimisation, the aviation operations domain and possibly Dutch-language ability.",
+      "gaps": [
+        "Azure cloud experience not evidenced (AWS instead)",
+        "Operations research / optimisation modelling not evidenced",
+        "MLOps / Git / CLI not explicitly evidenced",
+        "Dutch language proficiency unknown",
+        "Aviation operations domain experience not evidenced"
+      ]
+    },
+    "final_score": 56.57
+  },
+  {
+    "key": "glassdoor:1010342628634",
+    "job": {
+      "id": "gd-1010342628634",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342628634",
+      "job_url_direct": null,
+      "title": "Senior Data Scientist",
+      "company": "Vandebron",
+      "location": "Amsterdam, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 5400.0,
+      "max_amount": 6500.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "organic",
+      "emails": "tommythomassen@vandebron.nl",
+      "description": "### **Who we are**\n\nAt Vandebron, we're transforming the energy landscape, steering away from the conventional to champion sustainability. Born in 2014, our journey began with Chapter 1, disrupting the market with a transparent platform connecting consumers directly to local, green energy producers.\n\nNow, in Chapter 2, we are dedicated to ensuring 100% green energy availability, 100% of the time. Think smart solutions: flexible use of wind and solar farms and efficient energy storage.\n\nNo waiting around, we actively shape a sustainable future. Good energy, smart solutions: that's Vandebron.\n\n### **Your impact**\n\nWhich customers are at risk of leaving, and which interventions genuinely help them stay?\n\nAs a Senior Data Scientist in Vandebron's Data & Intelligence team, you'll help build the intelligence behind better customer decisions. Your initial focus will be retention and renewal: understanding customer behaviour, predicting outcomes and determining which actions create value for our customers and our business.\n\nYou'll develop and evaluate predictive models, design experiments and work closely with business and engineering colleagues to turn scientific insights into practical decisions. You'll build on existing capabilities and develop new ones where they can make a meaningful difference.\n\nThis is an opportunity to help shape Vandebron's Consumer Data Science capability, combining hands-on modelling with the independence to challenge assumptions and discover what really works.\n\n### **What you'll do**\n\n* Frame decisions before modelling: Work with business owners to define the problem, available actions, success measures and economic objectives before choosing an analytical approach.\n* Develop actionable intelligence: Build and validate predictive models for churn, propensity, risk and customer response, choosing methods appropriate to the decision.\n* Evaluate existing intelligence: Assess internal and externally developed models against transparent baselines, considering leakage, temporal validation, calibration, drift and coverage.\n* Measure real intervention impact: Design experiments, holdouts or credible observational studies to distinguish prediction from incremental impact and communicate the limits of the evidence.\n* Connect intelligence to business value: Partner with Retention and Commercial on customer interventions, and with Finance on customer-value assumptions and economic trade-offs.\n* Develop sustainable Data Science practices: Collaborate with Data Engineering to operationalise and monitor models, establish reproducible workflows and develop scientific expertise through collaboration and peer review.\n\n### **What you bring**\n\n* Applied Data Science: 5+ years of relevant hands-on experience developing and evaluating predictive models that have informed real customer or commercial decisions.\n* Technical expertise: Strong Python and SQL skills, experience working with complex operational data, and the ability to develop reliable, reproducible models.\n* Scientific rigour: Strong foundations in statistics, experimental design, model validation and causal inference. You understand calibration, leakage, uncertainty and the challenges of monitoring deployed models.\n* Independent judgement: You can navigate ambiguous problems, select appropriate methods and make evidence-based recommendations, including recommending against building a model when that is the right decision.\n* Business partnership: You communicate complex findings clearly, challenge assumptions constructively and collaborate effectively with business and technical colleagues.\n* Nice to have: Customer lifetime value, churn or retention modelling, uplift methods, subscription or energy economics, Snowflake/dbt, or experience with AI-assisted analytical workflows.\n\n### **What's in it for you**\n\n* A salary, based on experience, ranging between €5,400-6,500 gross per month, based on 40 hours and excluding holiday allowance\n* An annual bonus based on company performance\n* 30 days of paid leave per year\n* Additional paid time off, for life events (moving, wedding celebrations, enhanced parental leave), Liberation Day off every year and on top of that 2 extra days off per year: one for volunteering, one for choosing sustainable travel\n* Work abroad for up to 6 weeks per year (max. 4 consecutive, including up to 4 weeks outside the EU)\n* A possibility to have a sabbatical after 3 years\n* €1,200 annual learning budget + unlimited access to L&D programs\n* Strong focus on your well-being, with unlimited access to the mental health platform OpenUp\n* A solid pension scheme\n* Income protection through long-term illness insurance\n* €50 net allowance per month for phone & WiFi\n* A one-time €200 home office setup budget\n* Discount on your Vandebron invoice\n* A flexible hybrid setup between home and our carbon-neutral Amsterdam office\n* Daily free, healthy, vegetarian lunches cooked in-house\n* An NS Business Card if you live more than 10km from the office\n\n### **Why join Vandebron?**\n\n* Make a real impact: Help shape customer intelligence and commercial decisions that support Vandebron's success and the energy transition.\n* Work with great colleagues: Collaborate with motivated Data, Commercial and Finance colleagues who care about understanding what really works.\n* A role with ownership: Exercise independent scientific judgement, develop new capabilities and see your evidence influence real business decisions.\n* A fast-moving environment: Work with a modern data stack while helping develop the trusted data foundations and intelligence capabilities Vandebron needs for its next chapter.\n\n### **A career move that matters**\n\n* Help establish Vandebron's Consumer Data Science capability as a senior, hands-on individual contributor.\n* Develop expertise in customer intelligence, commercial decisioning and experimentation while contributing to the transition towards renewable energy.\n\n### **Interested?**\n\nIf this role excites you, apply via this page.\n\nStill have questions? Feel free to ask via tommythomassen@vandebron.nl.\n\nAt Vandebron, we believe in diversity, inclusiveness, and equal career opportunities. Be your authentic self, and it's totally okay with us if you don't mention your gender or date of birth on your resume. We also care about your privacy and handle your data carefully. Under the GDPR, you are not required to provide us with any information about your health, race/nationality, or religion, and you may also omit your social security number (BSN) and passport photo from your job application documentation.",
+      "company_industry": "Energie en utilities",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE1463301.htm",
+      "company_logo": "https://media.glassdoor.com/sql/1463301/vandebron-squarelogo-1489143703211.png",
+      "company_url_direct": "https://www.vandebron.nl",
+      "company_addresses": "Amsterdam, Nederland",
+      "company_num_employees": "51 tot 200 werknemers",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": "Vandebron is een innovatieve energieleverancier met een bijzondere missie: de energiemarkt eerlijker, transparanter en duurzamer maken. We hebben een ambitieus team, overwegend jong en hoogopgeleid, maar met veel verschillende kenmerken en achtergronden. We zijn nieuwsgierig en willen geprikkeld worden en we denken dat zaken efficient en duurzaam kunnen. We zijn de afgelopen tijd hard gegroeid en hebben nog veel grotere plannen en daarom zijn we altijd op zoek naar mensen die meebouwen aan onze missie.",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 4.3,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342628634",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342628634",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342628634",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Predictive modelling (churn, propensity, risk)",
+        "Statistics",
+        "Experimental design / A/B testing",
+        "Causal inference",
+        "Model validation (leakage, calibration, drift)",
+        "Model monitoring",
+        "Business stakeholder communication",
+        "Nice to have: uplift modelling, CLV, Snowflake/dbt, AI-assisted analytical workflows"
+      ],
+      "responsibilities": [
+        "Frame business decisions with stakeholders before modelling",
+        "Build and validate churn, propensity, risk and customer response models",
+        "Evaluate internal and external models against baselines",
+        "Design experiments, holdouts and observational studies to measure intervention impact",
+        "Partner with Retention, Commercial and Finance on customer value",
+        "Collaborate with Data Engineering to operationalise and monitor models"
+      ],
+      "seniority": "Senior (5+ years)",
+      "salary": "EUR 5,400 - 6,500 per month"
+    },
+    "deterministic": {
+      "score": 52.0,
+      "matched_keywords": [
+        "Python",
+        "SQL"
+      ],
+      "covered_required_skills": [
+        "Python",
+        "SQL"
+      ]
+    },
+    "semantic": {
+      "score": 62,
+      "rationale": "Data Scientist role in Amsterdam (preferred location) that matches the target role. Strong overlap on Python, SQL, scikit-learn predictive modelling and data quality. The candidate's anomaly detection and LLM-automation work is relevant to model building and AI-assisted workflows. However, the role is senior and requires 5+ years, while the candidate has 4. It also emphasises causal inference, experimentation, uplift and churn/customer modelling, which the profile does not show; the candidate's domain is regulatory technology rather than consumer/commercial.",
+      "gaps": [
+        "4 years experience vs 5+ required",
+        "No evidenced experimental design / causal inference / uplift experience",
+        "No churn, retention or CLV modelling evidenced",
+        "No Snowflake/dbt experience",
+        "Consumer/energy domain experience not evidenced"
+      ]
+    },
+    "final_score": 56.0
+  },
+  {
+    "key": "glassdoor:1010342999582",
+    "job": {
+      "id": "gd-1010342999582",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342999582",
+      "job_url_direct": null,
+      "title": "Senior Data Scientist",
+      "company": "Just Eat",
+      "location": "Amsterdam, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime, parttime",
+      "salary_source": null,
+      "interval": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "organic",
+      "emails": null,
+      "description": "**Position:** Senior Data Scientist\n\n**Department:** Growth & Customer Experience\n\n**Reporting to:** Data Science Manager\n\n**Location:** London, Bristol, Amsterdam\n\n**Hybrid role:** 3 days a week from our office & 2 days working from home\n\n**Full time / Part time role:** Full time\n\n**Ready for a challenge?**\n\nThen Just Eat Takeaway.com might be the place for you. We're a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it's a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe.\n\n**About this role**\n-------------------\n\nThe AI Growth team builds the AI systems that make JET's marketplace more relevant for millions of customers and partners across 14 countries. From foundation models and embeddings for search and recommendations to intelligent targeting for personalised offers and push notifications, our work reaches real scale.\n\nAs a Senior Data Scientist, you'll be the technical lead on your workstream. You'll own complex ML solutions from problem framing to production measurement, working closely with ML Engineers and Data Engineers. You'll also decide which problems are worth solving.\n\nWe're looking for someone who lives our behaviours of lead, deliver and care. You'll put customers first and work as a team to deliver.\n\n**These are some of the key components to the position:**\n---------------------------------------------------------\n\n* Own your results – lead multi-sprint ML projects from problem framing to production, managing trade-offs and sharing findings clearly with stakeholders.\n* Be decisive – choose which problems are worth solving, then make and defend your modelling decisions with clarity.\n* Shape technical direction – write design documents that weigh data, latency, interpretability and maintainability, so Leads and Principals can act on them.\n* Build for relevance – develop and train embedding models and the foundation model platform behind search and recommendations.\n* Personalise at scale – build the intelligent targeting systems that power personalised offers and push notifications.\n* Innovate with generative AI – design and own LLM-based solutions for customer and partner representations, personalisation or recommendations, including training data curation and quality monitoring.\n* Close the offline-to-online gap – build evaluation frameworks linked to the business metric, and investigate when offline results don't translate.\n* Prove the impact – run well-powered online experiments that show measurable, attributable incremental orders across markets.\n* Break down silos – partner with ML Engineers and Data Engineers to bring models to commercial scale.\n* Raise the bar – act as primary technical reviewer for junior colleagues, giving teaching-oriented feedback that helps everyone succeed.\n\n**What will you bring to the team?**\n------------------------------------\n\n* Hands-on experience owning ML systems end-to-end, with production-quality Python and confident SQL for large-scale data warehouses.\n* Experience building offline evaluation frameworks, from metric selection and holdout strategy to leakage checks and links to business metrics.\n* Skill in designing production data pipelines, including feature specification, lookback window rationale, sparse data and cold-start cases.\n* Practical experience with retrieval, ranking or embedding-based approaches in production, and a clear view of how to close the offline-to-online gap.\n* Experience evaluating LLM-based outputs, including quality dimensions, judge pipelines and hallucination checks, treating \"it looks good\" as the start of a methodology.\n* Confidence designing A/B tests at scale, covering randomisation unit, statistical power and novelty effects, and explaining results to any audience.\n* Strong written and verbal communication, turning complex modelling decisions into clear recommendations without losing nuance.\n* An analytical, solution-focused mindset: comfortable with ambiguity, valuing simplicity and bringing clarity to open questions.\n* A collaborative, supportive approach, with a commitment to mentoring others, giving and receiving feedback, and celebrating team wins.\n* Nice to have: causal inference or uplift modelling, parameter-efficient LLM fine-tuning, and ML orchestration or experiment tracking tools.\n\n**At JET, this is how we play**\n-------------------------------\n\nOur teams forge connections internally and work with some of the best-known brands on the planet, giving us truly international impact in a dynamic environment.\n\n  \n\nBeing the best at what we do isn't just about delivering on our strategy. It's a competition for something incredibly valuable – our customers' choice. Every time a customer decides where to order, they're picking a side.\n\nAt the heart of the JET Customer League are our values and behaviours. They guide every interaction, every decision, every innovation. These are the actions we need to perform consistently and brilliantly, to surpass the competition and earn our customers' loyalty, again and again.\n\nFun, fast-paced and supportive, the JET culture is about movement, growth, helping one another to succeed and celebrating wins. By truly living our values and embodying our behaviours, we're building a customer-first culture which enables us to stay one step ahead of the competition.\n\n**Inclusion, Diversity & Belonging**\n------------------------------------\n\nNo matter who you are, what you look like, who you love, or where you are from, you can find your place at Just Eat Takeaway.com. We're committed to creating an inclusive culture, encouraging diversity of people and thinking, in which all employees feel they truly belong and can bring their most colourful selves to work every day.\n\n**What else are we delivering?**\n--------------------------------\n\nWant to know more about our JETers, culture or company? Have a look at our career site where you can find people's stories, blogs, podcasts and more JET journeys.\n\n**Are you ready to join the team? Apply now!**\n----------------------------------------------",
+      "company_industry": "Internet- en webservices",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE490124.htm",
+      "company_logo": "https://media.glassdoor.com/sql/490124/just-eat-takeaway-com-squareLogo-1688479136388.png",
+      "company_url_direct": "http://careers.justeattakeaway.com",
+      "company_addresses": "Amsterdam, Nederland",
+      "company_num_employees": "10000+ medewerkers",
+      "company_revenue": "$1 tot $5 miljard (USD)",
+      "company_description": "Just Eat Takeaway.com is a leading global online food and retail delivery company, connecting tens of millions of consumers with over 699,000 local partners through our websites and apps. We offer an online marketplace where supply and demand for food delivery and ordering meet in 19 countries.\n\nHeadquartered in Amsterdam, the company was created in January 2020 by bringing together two of the world’s most successful food delivery firms: Takeaway.com (founded in 2000 in The Netherlands) and Just Eat (founded in 2001 in Denmark).",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 3.5,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342999582",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342999582",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342999582",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Machine learning end-to-end ownership",
+        "Embedding models",
+        "Retrieval/ranking/recommendation systems",
+        "LLM solutions and LLM output evaluation",
+        "Offline evaluation frameworks",
+        "Production data pipelines / feature engineering",
+        "A/B testing and experimentation",
+        "Mentoring",
+        "Causal inference/uplift modelling (nice to have)",
+        "Parameter-efficient LLM fine-tuning (nice to have)",
+        "ML orchestration/experiment tracking (nice to have)"
+      ],
+      "responsibilities": [
+        "Lead multi-sprint ML projects from problem framing to production",
+        "Write technical design documents",
+        "Develop and train embedding models and the foundation model platform for search and recommendations",
+        "Build intelligent targeting for personalised offers and push notifications",
+        "Design and own LLM-based solutions including training data curation and quality monitoring",
+        "Build offline evaluation frameworks linked to business metrics",
+        "Run online A/B experiments across markets",
+        "Partner with ML and Data Engineers to scale models",
+        "Act as technical reviewer and mentor for junior colleagues"
+      ],
+      "seniority": "Senior",
+      "salary": "unknown"
+    },
+    "deterministic": {
+      "score": 49.23,
+      "matched_keywords": [
+        "Python",
+        "SQL"
+      ],
+      "covered_required_skills": [
+        "Python",
+        "SQL"
+      ]
+    },
+    "semantic": {
+      "score": 66,
+      "rationale": "Data Scientist role in Amsterdam, which matches the candidate's target role and preferred location. The candidate has Python, SQL, PySpark, scikit-learn, LLM/RAG work (LangChain, AWS Bedrock) and data quality pipelines, which covers the core stack and the generative AI part of the role. However, the role is senior with technical lead ownership and focuses on recommendation, search and embedding systems, large-scale A/B testing and personalisation. The candidate's profile is in regtech, anomaly detection and reporting automation, and shows no recommender, ranking or experimentation experience. 4 years of experience is borderline for a senior technical lead.",
+      "gaps": [
+        "No stated experience with recommendation, ranking or embedding systems in production",
+        "No stated experience designing large-scale A/B tests",
+        "No stated experience with LLM evaluation methods (judge pipelines, hallucination checks)",
+        "Senior technical lead and mentoring experience not evidenced",
+        "Causal inference/uplift modelling and LLM fine-tuning not in profile",
+        "Consumer marketplace/personalisation domain experience missing"
+      ]
+    },
+    "final_score": 55.94
+  },
+  {
+    "key": "glassdoor:1010342669559",
+    "job": {
+      "id": "gd-1010342669559",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342669559",
+      "job_url_direct": null,
+      "title": "Senior Data-analist",
+      "company": "GVB",
+      "location": "Amsterdam, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 4170.0,
+      "max_amount": 6004.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "sponsored",
+      "emails": null,
+      "description": "Voor keuzes over reisproducten en dienstverlening wil GVB weten hoe mensen reizen en welke reisproducten ze kopen. De cijfers komen uit verschillende systemen en sluiten soms niet op elkaar aan. Als data-analist bij GVB breng je die gegevens samen in betrouwbare analyses en adviseer je het management. Dat doe je in een nieuw datateam dat je vanaf het begin mee opbouwt.\n\n**Dit ga je doen**\n------------------\n\nAls data-analist onderzoek je grote hoeveelheden gegevens over onder andere reisgedrag, reizigersontwikkeling en commerciële prestaties. Je combineert informatie uit verschillende bronnen en ontwikkelt analyses en dataproducten die collega's helpen bij strategische en operationele beslissingen.\n\nJe werkt nauw samen met collega's van Commercie en andere afdelingen binnen GVB. Je onderzoekt welke informatie zij nodig hebben, stelt kritische vragen en vertaalt hun behoeften naar bruikbare oplossingen. Daarbij werk je samen met dataengineers die zorgen dat de juiste gegevens beschikbaar zijn.\n\nConcreet betekent dit dat je:\n\n* Complexe data-analyses uitvoert en trends, patronen en afwijkingen onderzoekt om kansen en risico's zichtbaar te maken.\n* Dashboards, rapportages en dataproducten ontwikkelt en verbetert, zodat collega's prestaties kunnen volgen en tijdig kunnen bijsturen.\n* Management en stakeholders adviseert en jouw bevindingen vertaalt naar concrete aanbevelingen voor beleid, productontwikkeling en dienstverlening.\n* Data monitort en de informatievoorziening continu verbetert, waarbij je werkt aan betere datakwaliteit en analyseprocessen en onderzoekt hoe je rapportages kunt automatiseren en nieuwe analysetechnieken, waaronder AI, kunt toepassen.\n\nJe krijgt de ruimte om zelf verbeteringen voor te stellen en nieuwe ideeën uit te werken. Daarbij help je collega's om jouw inzichten daadwerkelijk toe te passen. Zo draag je bij aan betrouwbare besluitvorming en de verdere verbetering van onze dienstverlening, producten en reizigerservaring.\n\n**Dit neem je mee**\n-------------------\n\nJe bent een ervaren data-analist die zelfstandig complexe vraagstukken oppakt. Je kijkt kritisch naar cijfers en kunt onderbouwen welke conclusies je trekt. Een datateam dat nog vorm krijgt, past bij je.\n\n* **Aantoonbare ervaring met data-analyse en BI.** Je hebt minimaal vijf jaar ervaring met data-analyse en business intelligence. Je hebt zelfstandig dashboards, rapportages en andere dataproducten ontwikkeld die collega’s gebruiken om beslissingen te nemen.\n* **Technische kennis.** Je kent databases, datamodellen, datawarehouses en ETL-processen en kunt inschatten welke gegevens geschikt zijn voor een analyse. Je hebt ervaring met SQL en visualisatietools zoals Power BI, Qlik Sense of Tableau. Ook heb je in Databricks SQL-analyses uitgevoerd op data uit een cloudplatform.\n* **Ervaring met adviseren op basis van data.** Je vraagt door tot duidelijk is welke beslissing achter een vraag zit en kunt inschatten welke analyse of welk dataproduct daarbij past. Ook aan collega’s zonder data-achtergrond kun je uitleggen wat de uitkomsten betekenen voor commerciële en andere keuzes binnen GVB.\n* **Initiatief en gevoel voor besluitvorming.** Je neemt zelf het voortouw en weet collega’s mee te krijgen in een nieuwe werkwijze. Je begrijpt hoe besluiten in een grote organisatie tot stand komen en houdt het resultaat voor ogen, ook als een verandering tijd kost.\n* **Hbo-werk- en denkniveau**, bij voorkeur in informatica, data science of een vergelijkbare richting.\n\n**Hier mag je op rekenen**\n--------------------------\n\nJij zet jouw kennis en ervaring in om GVB verder te helpen, dus zorgen wij goed voor jou. Dat merk je aan alles. Wij bieden jou:\n\n* Een salaris tussen € 4.170 en € 6.004 bruto per maand (schaal 10a), op basis van 36 uur per week, afhankelijk van je opleiding en ervaring.\n* Een 13e maand, 8% vakantiegeld en een duurzame inzetbaarheidsuitkering van 1,5%.\n* Een goed geregeld pensioen via ABP, waarbij GVB twee derde van de premie betaalt.\n* Gratis en onbeperkt reizen met GVB voor jou, ook in je vrije tijd. Jouw gezin kan met korting reizen.\n* Gemiddeld 21 vrije dagen per jaar (afhankelijk van je leeftijd), met de mogelijkheid om extra uren bij te kopen.\n* Extra verlofuren in plaats van Goede Vrijdag en 1 mei.\n* Een tegemoetkoming in je zorgpremie van € 84,91 per maand.\n* Een passende vergoeding voor woon-werkverkeer, afhankelijk van hoe en wanneer je reist. Waar mogelijk is het OV het uitgangspunt.\n* De mogelijkheid om hybride te werken, met een thuiswerkvergoeding en passende thuiswerkmiddelen.\n* Verschillende opleidings- en doorgroeimogelijkheden.\n\n**Jouw team**\n-------------\n\nSamen met een product owner en twee data-engineers vorm je als data-analist het nieuwe datateam binnen Marketing & Vervoerontwikkeling.\n\nOmdat het team nieuw is, bepalen jullie samen hoe jullie werken, welke processen nodig zijn en hoe jullie de samenwerking met andere afdelingen vormgeven. Je krijgt de ruimte om met jouw kennis en ideeën bij te dragen aan de verdere ontwikkeling van het team.\n\nSamen zorgen jullie dat data steeds beter wordt benut bij het ontwikkelen van producten, het verbeteren van de dienstverlening en het nemen van beslissingen. Dit doe je voor verschillende afdelingen binnen GVB, zoals Verkoop & Service, Verkeersregie en Reisinformatie\n\n  \n\n### **Waar je komt te werken**\n\n**Hoofdkantoor GVB** Arlandaweg 106 1043 HP Amsterdam\n\n  \n\n**Over GVB als werkgever**\n--------------------------\n\nIeder mens heeft een eigen bestemming en brengt een eigen verhaal met zich mee. Iedere medewerker bij GVB draagt bij aan de reis die zij maken. We verzorgen dagelijks het vervoer voor honderdduizenden mensen in en rond Amsterdam. 24 uur per dag en 365 dagen per jaar. Samen verbinden we een wereld aan lijnen, verhalen en mensen.\n\nJe ziet onze bussen, metro’s, trams en veerponten. Maar wij zijn meer dan dat. Achter de schermen schuilt een dynamische wereld waarin onze medewerkers in allerlei rollen ervoor zorgen dat de stad bereikbaar blijft. Als werkgever willen wij elke medewerker verbinden met onze koers: een belangrijke bijdrage leveren voor een leefbare en bereikbare stad. Ga je mee?\n\n  \n\n**Sollicitatieproces**\n----------------------\n\nWij selecteren sollicitanten op basis van talent. Diversiteit verwelkomen wij.\n\n##### **Solliciteren**\n\nKlik op 'Solliciteer direct' en voeg je cv en motivatiebrief toe. Je ontvangt direct een bevestiging per e-mail.\n\n##### **Beoordeling sollicitatie**\n\nJe ontvangt uiterlijk 2 weken na de sluitingsdatum bericht of we met je verdergaan in het sollicitatieproces.\n\n##### **Eerste gesprek**\n\nWe maken graag kennis met je in een eerste gesprek op locatie. Hierna volgt mogelijk nog een assessment.\n\n##### **Vervolggesprek**\n\nZijn we beiden enthousiast, dan nodigen we je graag uit voor een vervolggesprek.\n\n##### **Arbeidsvoorwaardengesprek**\n\nIn het arbeidsvoorwaardengesprek doen we je een aanbod. Bij acceptatie volgt het definitieve contract. We heten je van harte welkom bij GVB!",
+      "company_industry": "Spoorvervoer",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE454685.htm",
+      "company_logo": "https://media.glassdoor.com/sql/454685/gvb-amsterdam-squareLogo-1748950919989.png",
+      "company_url_direct": "https://werkenbijgvb.nl/",
+      "company_addresses": "Amsterdam, Nederland",
+      "company_num_employees": "1001 tot 5000 werknemers",
+      "company_revenue": "100-500 miljoen USD",
+      "company_description": "In Amsterdam ontmoet je de wereld. En alle medewerkers bij GVB, in welke rol dan ook, hebben direct of indirect invloed op de reis die zij maken. We zijn met z’n allen een onderdeel van een groter geheel. Met ieder zijn eigen inbreng. Wil je trots zijn op je werk en onderdeel worden van prachtige verhalen? Bij GVB kan je zomaar je plek vinden, er zijn namelijk zoveel mogelijkheden.",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 3.7,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342669559",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342669559",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342669559",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "SQL",
+        "Power BI / Qlik Sense / Tableau",
+        "Databricks",
+        "Data modelling",
+        "Data warehousing",
+        "ETL",
+        "Business intelligence",
+        "Stakeholder advisory",
+        "Dutch"
+      ],
+      "responsibilities": [
+        "Perform complex analyses on travel behaviour and commercial performance",
+        "Identify trends, patterns and anomalies",
+        "Build and improve dashboards, reports and data products",
+        "Advise management with concrete recommendations",
+        "Monitor and improve data quality and automate reporting, including AI techniques",
+        "Help build a new data team"
+      ],
+      "seniority": "Senior (5+ years data analysis/BI)",
+      "salary": "EUR 4,170–6,004 per month (36 hrs, scale 10a) + 13th month + 8% holiday pay"
+    },
+    "deterministic": {
+      "score": 33.33,
+      "matched_keywords": [
+        "SQL",
+        "Databricks",
+        "Power BI"
+      ],
+      "covered_required_skills": [
+        "SQL",
+        "Databricks"
+      ]
+    },
+    "semantic": {
+      "score": 62,
+      "rationale": "Strong tool overlap: SQL, Power BI, Databricks, anomaly detection, data quality and reporting automation (including LLM-based automation) match the candidate's profile well. Located in Amsterdam, a preferred location. However, this is an analyst/BI role rather than a Data Scientist/AI/ML Engineer target role, asks for 5+ years BI experience (candidate has 4), and the Dutch-language posting implies Dutch proficiency.",
+      "gaps": [
+        "5 years data analysis/BI experience required vs 4",
+        "Role is analyst/BI-focused rather than DS/ML engineering",
+        "Dutch proficiency likely required; candidate's level unknown",
+        "Data warehousing/data modelling experience not explicitly evidenced"
+      ]
+    },
+    "final_score": 44.8
+  },
+  {
+    "key": "glassdoor:1010342988210",
+    "job": {
+      "id": "gd-1010342988210",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342988210",
+      "job_url_direct": null,
+      "title": "Senior Data Engineer",
+      "company": "Ministerie van Buitenlandse Zaken",
+      "location": "Den Haag, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime, temporary",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 4818.0,
+      "max_amount": 7094.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "organic",
+      "emails": "liesje.klomp@minbuza.nl, werkenbijbz@minbuza.nl",
+      "description": "Schedeldoekshaven 101 te Den Haag\n\n\n* Gepromoveerd, Universitair Master, Universitair oude stijl, Wo\n* 36 uur\n* Schaal 12 / €4.818 - €7.094 (bruto)\n* Documentatie en Informatievoorziening, (Data)analyse, ICT\n\n  \nSolliciteer voor 16 december 2026\n  \n\n**Dit ga je doen**\n------------------\n\nKom jij als senior data engineer ons ministerie versterken? Als Data Engineer weet je als geen ander dat de opkomst van informatie gestuurd werken onvermijdelijk is. Data is overal om ons heen. Het toepassen van data kan BZ efficiënter en slimmer maken. Het doel van het Data Competence Centre is om (big)data (intern/extern, gestructureerd/ongestructureerd) te verzamelen en deze zodanig te rangschikken dat de data kan worden toegepast om tot inzichten te komen ter ondersteuning van de processen van BZ. Voor de ontwikkeling hiervan is een business intelligence & analytics en data science team ingericht. Je komt te werken in een multidisciplinair scrumteam voor de business intelligence producten o.a. bestaande uit data analisten, ontwikkelaars en business vertegenwoordigers. In samenwerking met vertegenwoordigers van diverse directies wordt gewerkt aan het gestructureerd ontsluiten van de belangrijkste systemen van BZ en het onderbrengen van deze gegevens in een enterprise data warehouse en bijbehorende analytische omgevingen. Voor de facilitering van dit team is BZ op zoek naar een bevlogen Senior Data engineer met relevante ervaring op het Microsoft Azure platform.\n\nDe data-engineer speelt een centrale rol bij het strategisch positioneren en toepasbaar (beschikbaar maken, automatiseren, inladen en prepareren) maken van de data- en analyse-initiatieven voor (beleids)directies en posten. Het grootste deel van het werk besteedt de dataengineer aan het bouwen, beheren en optimaliseren van datapipelines en het effectief verplaatsen van deze datapipelines naar productie. Dit betreft primair de financiële en personeelsdata. Ervaring met die data(bronnen) is dan ook een pre.\n\nDe Data Engineer werkt nauw samen met het functionele DevOps team van Infra Engineers, analisten en Tableau ontwikkelaars. Hiervoor is soms een flinke dosis flexibiliteit en creativiteit nodig richting de collega teamleden. De geschikte kandidaat weet van aanpakken, kan goed omgaan met een grote verscheidenheid werkzaamheden gedurende de werkdagen en is een echte teamspeler. Bovendien is de Data engineer de specialist op het gebied van ontsluiten van data uit bronnen, datatransformaties en datamodelleren.\n\nJe speelt een centrale rol binnen het Business Intelligence Team van BZ.\n  \nBuitenlandse zaken heeft de ambitie door te groeien naar een informatie gestuurde, data-gedreven organisatie. Om dit te verwezenlijken loopt een diversiteit aan business intelligence & analytics (BIA) en data science projecten die grotendeels in elkaar verweven zijn. Ontwikkeling en beheer worden uitgevoerd door twee ontwikkel- en beheerteams onder aansturing van twee projectleiders.\n  \n  \nDe verschillende agile-scrum teams werken nauw samen met producteigenaren en opdrachtgevers vanuit verschillende afdelingen. Verschillende stakeholders, verschillende belangen, allemaal met als doel steeds beter en meer informatiegestuurd te kunnen werken voor een steeds grotere gebruikersgroep.\n  \n  \nJe activiteiten gaan zich richten op het doorontwikkelen van het datawarehouse op basis van het Databricks platform. Uitgebreide kennis van python en sql is hiervoor van belang.\n  \n  \nDe volgende taken en resultaatgebieden worden onderkend;\n  \n\n* Ontwikkelt, onderhoudt en optimaliseert datapipelines voor specifieke informatieproducten. Hiervoor wordt het Databricks platform gebruikt.\n* Ondersteunt, adviseert en stemt af met data analisten, infra engineer, visualisten, datascientists en BI-consultant (en informatiemanagers) betreffende informatieplanning en informatiestrategie\n* Werkt nauw samen met BI-consultants, datagebruikers, datascientists e.a. op in de hiervoor genoemde technieken, zodat ze in staat zijn om de data die ze nodig hebben te integreren en te gebruiken\n* Draagt er zorg voor dat de workloads gemanaged (deployment via devops pipelines) naar ontwikkeling en productie worden gebracht. Dit proces wordt door de data-engineer continu doorontwikkeld\n* De Data-engineer is verantwoordelijk voor het monitoren en signaleren van de meest recente ontwikkelingen van innovatieve en moderne tools, technieken en architectuur voor data-ontwikkeling en beheer\n* De data-engineer draagt zorg voor het zoveel mogelijk geheel of gedeeltelijk automatiseren van de laad- en verwerkingsprocessen\n* Draagt er samen met o.a. de datasteward zorg voor dat compliance-eisen en datagovernance worden verwerkt in de technische oplossing, zodat gebruikers (BI-consultants, data-scientists, datagebruikers) de data op een verantwoorde manier gebruiken\n* Denkt onafhankelijk en zet technologische kennis in om verschillende concepten te integreren zodat unieke oplossingen ontstaan (Innoveren).\n\n  \n\n**Dit krijg je**\n----------------\n\n* Schaal 12\n    \n  €4.818 - €7.094 (bruto)\n* Arbeidsovereenkomst voor bepaalde tijd\n* 24 maanden\n* 36 uur\n* Je salaris is afhankelijk van je kennis en ervaring.\n\n  \n\n**Dit bieden we nog meer**\n--------------------------\n\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.\n\n  \n\n**Dit vragen wij**\n------------------\n\n* Je beschikt over een WO diploma in een data richting.\n* Je hebt programmeerervaring in Python en Databricks.\n* Je hebt relevante en aantoonbare ervaring op het vlak van Data engineering.\n* Je hebt relevante en aantoonbare ervaring met het analyseren en implementeren van strategische, tactische en technische vraagstukken rondom het integreren en ontsluiten van bronnen.\n* Je hebt ervaring met agile werken en inzet in scrumteams en met het opstellen van data modellen (stermodel, 3nf model, datavault).\n* Je bent innovatief; je komt met nieuwe ideeën en weet deze op een prettige en professionele manier te communiceren.\n\n  \n\n**Hier kom je te werken**\n-------------------------\n\n### **Meer over IDI/DC**\n\n#### **IDI**\n\nDe Directie Informatievoorziening en Digitale Innovatie (IDI) is verantwoordelijk voor de IT-voorziening van het Ministerie van Buitenlandse Zaken. Met ruim 100 medewerkers zorgen we ervoor dat onze BZ-collega’s waar ook ter wereld hun werk kunnen doen met de beste en veiligste ICT en informatievoorziening. Dat doen we door regie te voeren op externe leveranciers (zowel commercieel als overheidspartijen) die IT-diensten aan BZ leveren, zodat de 5000 collega’s in binnen- en buitenland optimaal digitaal kunnen (samen)werken. Maar ook door de strategisch partner te zijn van de departementsleiding op het gebied van digitalisering. En door het departement te ondersteunen in het digitaal professioneel functioneren.\n\nOnderdeel van de directie IDI is het cluster Data Competence Centre BZ (DCBZ). Dit cluster is verantwoordelijk voor de ondersteuning van het werken met data bij BZ. Dit wordt gedaan door de ontwikkeling van informatieproducten en rapportages, die alle processen van BZ raken. Of het nu gaat om een bijdrage leveren aan inzicht in en voorspellen van de veiligheidssituatie in een land of regio op basis van onder meer open datasets of het inzicht in de uitgaven van BZ voor ontwikkelingssamenwerking. Met data wordt dagelijks een belangrijke bijdrage geleverd aan het werk van BZ. Naast de ontwikkeling van producten staat het DCBZ ook aan de lat voor het ontwikkelen en implementeren van de kaders op het gebied van werken met data. Ook het adviseren over hoe te werken met data en het vergroten van het bewustzijn van de (on)mogelijkheden van werken met gegevens behoren tot de taken van het DCBZ.\n\n### **Over Ministerie van Buitenlandse Zaken**\n\nDe wereld verandert snel. In een tijd waarin geopolitieke spanningen groeien en de internationale omgeving turbulenter wordt, staat Buitenlandse Zaken (BZ) midden in de wereld van verandering.\n  \nHet werk van Buitenlandse Zaken draait om meer dan beleid alleen: we zorgen dat de belangen van Nederlanders overal ter wereld worden behartigd, dat onze waarden overeind blijven en dat onze vrijheden beschermd worden. Daarbij zoeken we steeds opnieuw de juiste balans tussen waarden, welvaart en weerbaarheid. Dit zijn geen makkelijke afwegingen, maar juist dáár maakt Buitenlandse Zaken het verschil.\n  \nAls één team werkt Buitenlandse Zaken samen met andere departementen, ieder vanuit de eigen rol en expertise, om richting te geven aan keuzes die ons allemaal raken. Vanuit Den Haag én in de rest van de wereld zijn we elke dag actief om Nederland sterker en veiliger te maken.\n  \nWij zijn de schakel tussen de Nederlandse regering, de regeringen van andere landen en tussen Nederland en internationale organisaties. Het ministerie coördineert het buitenlands beleid van de Nederlandse regering, inclusief de ontwikkelingshulp, en voert dit uit. We bouwen aan stabiliteit en veiligheid, maar ook aan kansen: voor Nederlanders die in het buitenland wonen, werken of reizen en openen deuren voor bedrijven die internationaal hun weg zoeken. Zo dragen we bij aan economische groei waar ook Nederland welvarender van wordt én dragen we bij aan een veilige, rechtvaardige en duurzame wereld.\n  \nMet 157 ambassades, consulaten-generaal en permanente vertegenwoordigingen zijn we wereldwijd aanwezig. Samen met ruim 3.200 collega’s in Den Haag, 800 uitgezonden BZ-medewerkers, 360 attachés en liaisons en meer dan 2.200 lokale medewerkers vormen we een krachtig netwerk dat het Nederlandse buitenlandbeleid uitdraagt.\n\n#### **Diversiteit en inclusie**\n\nBZ voert een actief diversiteitsbeleid en zet in op een inclusieve organisatie waarin elk team is samengesteld uit collega’s met diverse visies, achtergronden en persoonlijke kenmerken zoals gender (identiteit) en seksuele oriëntatie, cultuur en leeftijd. We bevorderen ook dat BZ een afspiegeling is van de Nederlandse samenleving en dat lokale collega’s op onze posten de lokale samenleving weerspiegelen. We doen dit door de talenten van mensen optimaal in te zetten en te benutten en door bij de samenstelling van teams en bij de aanname van nieuw talent te streven naar diversiteit in onder meer sekse, sociale en culturele achtergrond, en leeftijd.\n\n  \n\n**Bijzonderheden**\n------------------\n\n* We vragen je te solliciteren via de button ‘solliciteren op externe site’.\n* De selectieprocedure bestaat uit een briefselectie en (een) selectiegesprek(ken). Na elke fase bepalen we welke kandidaten doorgaan naar de volgende fase van de selectieprocedure.\n* Als je al een arbeidsovereenkomst bij de rijksoverheid hebt, zal bekeken worden welke contractsituatie voor jou van toepassing is.\n* De selectiegesprekken vinden plaats in december 2026 en/of januari 2027.\n\n  \n\n**Over de functiegroep Medewerker ICT/Techniek/Informatiebeheer/DIV**\n---------------------------------------------------------------------\n\nDoor het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.\n\n  \n\n**Stel gerust je vraag**\n------------------------\n\n### **Meer informatie over deze vacature**\n\n#### **Liesje Klomp**\n\nliesje.klomp@minbuza.nl\n\n### **Meer informatie over de sollicitatieprocedure**\n\n#### **Liesje Klomp**\n\nwerkenbijbz@minbuza.nl 070-3484000",
+      "company_industry": "Rijksoverheid",
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE499588.htm",
+      "company_logo": "https://media.glassdoor.com/sql/499588/ministry-of-foreign-affairs-netherlands-squarelogo-1426658895211.png",
+      "company_url_direct": "https://www.rijksoverheid.nl/ministeries/ministerie-van-buitenlandse-zaken",
+      "company_addresses": "Den Haag, Nederland",
+      "company_num_employees": "1001 tot 5000 werknemers",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": "Ministerie van Buitenlandse Zaken is ieder uur van de dag, ergens in de wereld actief Voor een handelsnatie als Nederland zijn goede internationale betrekkingen van levensbelang. Het ministerie van Buitenlandse Zaken behartigt die betrekkingen, zowel vanuit het departement in Den Haag als via een netwerk van ruim 150 vertegenwoordigingen over de hele wereld. Zij vormen de ogen en oren van Nederland in het buitenland.Nederland bouwt mee aan een veilige, stabiele en welvarende wereld. Wij zetten ons in om conflicten, armoede en onrecht te bestrijden en om de belangen van Nederlanders in het buitenland te behartigen. Buitenlandse Zaken geeft, in overleg met andere ministeries, vorm aan het Europa van de toekomst en zorgt ervoor dat Nederland in de EU met één stem spreekt. Op al die terreinen is Buitenlandse Zaken wereldwijd thuis.",
+      "skills": null,
+      "experience_range": null,
+      "company_rating": 3.9,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342988210",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342988210",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342988210",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Databricks",
+        "Microsoft Azure",
+        "Data pipelines",
+        "DevOps CI/CD deployment pipelines",
+        "Data modelling (star schema, 3NF, Data Vault)",
+        "Source integration",
+        "Agile/Scrum",
+        "Data governance and compliance",
+        "WO degree in a data field",
+        "Dutch language (implied)"
+      ],
+      "responsibilities": [
+        "Develop, maintain and optimise data pipelines on Databricks",
+        "Further develop the enterprise data warehouse",
+        "Deploy workloads to development and production via DevOps pipelines",
+        "Automate loading and processing",
+        "Advise and coordinate with analysts, data scientists, BI consultants and infra engineers",
+        "Embed compliance and data governance in technical solutions",
+        "Monitor developments in modern data tools"
+      ],
+      "seniority": "Senior",
+      "salary": "EUR 4,818 - 7,094 gross per month (Scale 12, 36 hours, 24-month temporary contract)"
+    },
+    "deterministic": {
+      "score": 35.0,
+      "matched_keywords": [
+        "Python",
+        "SQL",
+        "Databricks"
+      ],
+      "covered_required_skills": [
+        "Python",
+        "SQL",
+        "Databricks"
+      ]
+    },
+    "semantic": {
+      "score": 47,
+      "rationale": "Senior Data Engineer at a government ministry in Den Haag. Not a target role. The candidate has Python, SQL, PySpark and Databricks, which match the core technical requirements, and a regulatory/data quality background that relates to the compliance and governance focus. However, the role is pure data engineering for the data warehouse and BI (financial and HR data), with no ML/AI focus. It requires Azure, DevOps deployment pipelines and formal data modelling (star schema, 3NF, Data Vault), none of which are evidenced. The candidate's 4 years are in data science rather than data engineering, and the posting is in Dutch.",
+      "gaps": [
+        "Role is data engineering, not a target DS/AI/ML role",
+        "Microsoft Azure experience not in profile",
+        "Data modelling (star schema, 3NF, Data Vault) not evidenced",
+        "DevOps/CI/CD deployment experience not evidenced",
+        "Senior-level dedicated data engineering experience not evidenced",
+        "Dutch language proficiency likely required but unknown",
+        "Temporary 24-month contract"
+      ]
+    },
+    "final_score": 39.8
+  },
+  {
+    "key": "glassdoor:1010343611479",
+    "job": {
+      "id": "gd-1010343611479",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343611479",
+      "job_url_direct": null,
+      "title": "Data Engineer",
+      "company": "The Key To Life",
+      "location": "Arnhem, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 3000.0,
+      "max_amount": 4000.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "sponsored",
+      "emails": "eline@thekeytolife.nl",
+      "description": "Ben jij de Data Engineer die data omtovert tot inzichten? Solliciteer en bouw mee aan de toekomst van technologie!\n\n**Jouw profiel**\n----------------\n\nVoor deze uitdagende functie zoekt het bedrijf een gedreven professional met een stevige technische basis en een passie voor data-engineering. Je beschikt over minimaal drie tot vijf jaar relevante werkervaring waarbij je hebt gewerkt aan het bouwen en onderhouden van data-infrastructuren. Je bent analytisch sterk, houdt van puzzelen met complexe datasets en weet hoe je technische uitdagingen pragmatisch aanpakt. Daarnaast ben je een teamspeler die graag kennis deelt en anderen helpt groeien.\n\nConcreet verwachten wij:\n\n* Minimaal 3 tot 5 jaar aantoonbare ervaring als Data Engineer of vergelijkbare functie;\n* Sterke kennis van SQL en ervaring met relationele en NoSQL databases;\n* Ervaring met cloud-platformen zoals AWS, Azure of Google Cloud Platform;\n* Beheersing van programmeertalen zoals Python, Scala of Java;\n* Uitstekende beheersing van de Nederlandse taal in woord en geschrift.\n\n**Aanbod**\n----------\n\nHet bedrijf biedt een aantrekkelijk pakket aan arbeidsvoorwaarden dat past bij jouw ervaring en ambities. Je komt terecht in een omgeving waar technische excellentie wordt gewaardeerd en waar je de ruimte krijgt om jezelf continu te ontwikkelen. De organisatie investeert bewust in het welzijn en de groei van haar medewerkers, wat resulteert in een inspirerende werkomgeving waar innovatie en samenwerking hand in hand gaan.\n\nHet aanbod omvat:\n\n* Een competitief bruto maandsalaris tussen €3000 en €4000, afhankelijk van ervaring en expertise;\n* Een persoonlijk opleidingsbudget van €2500 per jaar voor trainingen, certificeringen en conferenties;\n* 27 vakantiedagen op basis van een fulltime dienstverband, met de mogelijkheid om extra dagen bij te kopen;\n* Flexibele werktijden en de mogelijkheid om deels vanuit huis te werken;\n* Een moderne werkplek met state-of-the-art technologie en ergonomische voorzieningen;\n* Pensioenregeling conform de Metaal en Techniek CAO met aantrekkelijke werkgeverscontributie;\n* Uitstekende doorgroeimogelijkheden naar senior of lead posities binnen de data-afdeling;\n* Een informele en collegiale bedrijfscultuur waarin kennisdeling en persoonlijke ontwikkeling centraal staan.\n\n**Functieomschrijving**\n-----------------------\n\nAls Data Engineer ben je verantwoordelijk voor het ontwerpen, bouwen en onderhouden van robuuste data-infrastructuren die de basis vormen voor data-analyses en machine learning toepassingen. Je werkt nauw samen met data scientists, software engineers en business stakeholders om ervoor te zorgen dat data op een efficiënte en betrouwbare manier beschikbaar komt. Je speelt een cruciale rol in het optimaliseren van datapipelines en het waarborgen van datakwaliteit binnen complexe omgevingen. Daarnaast draag je actief bij aan de doorontwikkeling van de data-architectuur en help je mee aan het vormgeven van best practices binnen het team.\n\nJouw taken omvatten:\n\n* Ontwerpen en implementeren van schaalbare data pipelines met moderne tools zoals Apache Spark, Kafka of Airflow;\n* Bouwen en onderhouden van data warehouses en data lakes in cloud-omgevingen zoals AWS, Azure of Google Cloud Platform;\n* Optimaliseren van database-queries en datastromen voor maximale performance en betrouwbaarheid;\n* Samenwerken met multidisciplinaire teams om data-requirements te vertalen naar technische oplossingen;\n* Monitoren en troubleshooten van data-infrastructuur om continuïteit te waarborgen;\n* Documenteren van architectuur, processen en technische specificaties.\n\nBinnen deze functie krijg je volop ruimte om jezelf te ontwikkelen. Het bedrijf biedt concrete doorgroeimogelijkheden naar bijvoorbeeld de rol van Lead Data Engineer of Data Architect. Je krijgt toegang tot een persoonlijk opleidingsbudget waarmee je certificeringen kunt behalen en deelname aan relevante trainingen en conferenties wordt actief gestimuleerd. Daarnaast is er de mogelijkheid om te specialiseren in specifieke technologieën of juist breder te ontwikkelen richting data science of cloud-architectuur.\n\n**Over de organisatie**\n-----------------------\n\nThe Key to Life is een platform waarop jij, als impactmaker, alle vacatures vindt die jou de kans geven om een bijdrage te leveren aan een betere wereld binnen de sectoren Tech, Health en Energy. Want wij geloven dat mensen de sleutel zijn tot een betere wereld!\n\nHieronder lees je meer over de organisatie waar deze sleutelpositie open staat:\n\nDit toonaangevende technologiebedrijf is gespecialiseerd in het ontwikkelen van geavanceerde data-infrastructuren en intelligente softwareoplossingen voor diverse sectoren. Met een team van ruim 80 professionals werkt de organisatie aan innovatieve projecten waarbij data centraal staat. Het bedrijf onderscheidt zich door een unieke combinatie van technische expertise en een pragmatische aanpak, waarbij complexe vraagstukken worden vertaald naar werkbare, schaalbare oplossingen.\n\nDe organisatie heeft deze vacature opengesteld vanwege aanhoudende groei en de toenemende vraag naar geavanceerde data-infrastructuren bij bestaande en nieuwe klanten. Het bedrijf werkt aan diverse projecten, variërend van het bouwen van real-time data pipelines tot het implementeren van cloud-native data platforms. Jaarlijks realiseert de organisatie meer dan 25 succesvolle data-implementaties en beheert het bedrijf datastromen van meerdere petabytes voor klanten in verschillende branches. De cultuur kenmerkt zich door een sterke focus op kennisdeling, waarbij engineers regelmatig deelnemen aan interne tech-talks en externe conferenties. Samenwerking staat voorop en iedereen krijgt de ruimte om bij te dragen aan technische beslissingen en architectuurkeuzes.\n\n**Meer weten over vacature #3595? Ik help je graag verder.**\n------------------------------------------------------------\n\nEline Brink  \n0627505544  \neline@thekeytolife.nl",
+      "company_industry": null,
+      "company_url": "https://www.glassdoor.nl/Overview/W-EI_IE8479565.htm",
+      "company_logo": null,
+      "company_url_direct": "https://www.werkenop.ipkw.nl",
+      "company_addresses": "Arnhem, Nederland",
+      "company_num_employees": "Onbekend",
+      "company_revenue": "Onbekend/niet van toepassing",
+      "company_description": null,
+      "skills": null,
+      "experience_range": null,
+      "company_rating": null,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010343611479",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343611479",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010343611479",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "SQL",
+        "Relational and NoSQL databases",
+        "AWS/Azure/GCP",
+        "Python/Scala/Java",
+        "Apache Spark",
+        "Kafka",
+        "Airflow",
+        "Data warehouses/data lakes",
+        "Dutch (fluent)"
+      ],
+      "responsibilities": [
+        "Design and implement scalable data pipelines (Spark, Kafka, Airflow)",
+        "Build and maintain data warehouses and data lakes in the cloud",
+        "Optimize database queries and data flows",
+        "Translate data requirements into technical solutions with multidisciplinary teams",
+        "Monitor and troubleshoot data infrastructure",
+        "Document architecture and processes"
+      ],
+      "seniority": "mid-level (3-5 years)",
+      "salary": "EUR 3,000-4,000 per month"
+    },
+    "deterministic": {
+      "score": 26.67,
+      "matched_keywords": [
+        "Python",
+        "SQL"
+      ],
+      "covered_required_skills": [
+        "SQL"
+      ]
+    },
+    "semantic": {
+      "score": 55,
+      "rationale": "Data Engineer role in Arnhem. Candidate has 4 years experience, strong Python/SQL/PySpark, Databricks and AWS exposure, plus data quality pipeline work, which overlaps well with pipeline building. However, role is pure data engineering rather than the candidate's target DS/AI/ML roles, requires fluent Dutch, and Kafka/Airflow/NoSQL are not in the profile. Salary is low for 4 years experience.",
+      "gaps": [
+        "Fluent Dutch required (not stated in profile)",
+        "Kafka/Airflow experience not evidenced",
+        "NoSQL databases not evidenced",
+        "Data warehouse/lake architecture not explicitly evidenced",
+        "Role not in target roles (Data Engineer)",
+        "Location Arnhem, not Amsterdam"
+      ]
+    },
+    "final_score": 38.0
+  },
+  {
+    "key": "glassdoor:1010342637217",
+    "job": {
+      "id": "gd-1010342637217",
+      "site": "glassdoor",
+      "job_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342637217",
+      "job_url_direct": null,
+      "title": "Power BI Specialist",
+      "company": "Data-First",
+      "location": "Limburg, Netherlands",
+      "date_posted": "2026-12-03T00:00:00.000",
+      "job_type": "fulltime, parttime",
+      "salary_source": "direct_data",
+      "interval": "monthly",
+      "min_amount": 5000.0,
+      "max_amount": 5000.0,
+      "currency": "EUR",
+      "is_remote": false,
+      "job_level": null,
+      "job_function": null,
+      "listing_type": "sponsored",
+      "emails": null,
+      "description": "**Power BI Specialist | Wil jij met Power BI en AI de wereld van groothandel en distributie slimmer maken? | Bouw mee aan een digitaal klantportaal en geef vorm aan de BI-omgeving | Tot €65K p/j | 37 vrije dagen | Limburg**\n\n**De organisatie**\n\nDeze organisatie is actief binnen de handelssector en ondersteunt zelfstandige ondernemers bij uiteenlopende bedrijfsprocessen. Digitalisering speelt een steeds grotere rol binnen de bedrijfsvoering, waarbij data een belangrijke pijler vormt. De organisatie investeert daarom volop in haar informatievoorziening en digitale dienstverlening.\n\nEen belangrijk uitgangspunt hierbij is dat ondernemers beter onderbouwde beslissingen kunnen nemen op basis van betrouwbare data. Binnen de organisatie heerst een informele cultuur met korte lijnen en veel zelfstandigheid. Je krijgt de ruimte om actief mee te denken over de inzet van nieuwe technologieën en de verdere ontwikkeling van de BI-omgeving.\n\n**De functie en het team**\n\nAls Power BI Specialist krijg je een belangrijke rol in de verdere professionalisering van Business Intelligence binnen de organisatie. Je komt terecht in een compact IT-team waarin verschillende disciplines nauw met elkaar samenwerken.\n\nJe werkt intensief samen met een BI Engineer, die verantwoordelijk is voor het onderliggende Azure-dataplatform, de dataverwerking en ETL-processen. Jouw verantwoordelijkheid ligt voornamelijk aan de front-endzijde van Business Intelligence, waarbij je betrouwbare data vertaalt naar dashboards, rapportages en concrete inzichten voor eindgebruikers.\n\nJe staat dicht bij de business en krijgt veel vrijheid om de Power BI-omgeving inhoudelijk vorm te geven.\n\n**Wat ga je doen**\n\nJe ontwikkelt en optimaliseert Power BI-dashboards en rapportages voor zowel interne als externe gebruikers. Je haalt informatiebehoeften op bij de business en vertaalt deze naar concrete analyses en bruikbare inzichten. Daarbij kijk je verder dan alleen visualisatie: je onderzoekt afwijkingen, herkent knelpunten en ontwikkelt controles en signaleringen.\n\nEen belangrijk project is de ontwikkeling van een digitaal klantportaal waarin aangesloten ondernemers zelfstandig toegang krijgen tot relevante informatie. Samen met de BI Engineer (bepaal je hoe deze informatievoorziening technisch en functioneel wordt ingericht.\n\nDaarnaast onderzoek je hoe AI kan worden ingezet om gebruikers op een veilige en vraaggestuurde manier toegang te geven tot data. Je denkt actief mee over nieuwe toepassingen en de mogelijkheden om de informatievoorziening verder te verbeteren.\n\nJe houdt je onder andere bezig met:\n\n* Ontwikkelen en optimaliseren van Power BI-dashboards en rapportages.\n* Vertalen van businessvraagstukken naar relevante analyses en visualisaties.\n* Ontwikkelen van controles en signaleringen.\n* Bijdragen aan de ontwikkeling van een digitaal klantportaal.\n* Onderzoeken en toepassen van AI binnen de BI-omgeving.\n* Samenwerken met de BI Engineer om de kwaliteit en toegankelijkheid van data te waarborgen.\n\n**Wat breng je mee**\n\n* Ervaring met het ontwikkelen van Power BI-dashboards en rapportages en het vertalen van businessvraagstukken naar concrete data-analyses.\n* Affiniteit met AI en het vermogen om zelfstandig nieuwe technologieën te doorgronden en toe te passen.\n\n**Wat krijg je ervoor terug**\n\n* Een bruto jaarsalaris tot €65.000.\n* 25 vakantiedagen en 12 ATV-dagen.\n* De mogelijkheid om 32 tot 40 uur per week te werken.\n* Eén thuiswerkdag per week.\n* Veel zelfstandigheid en invloed op de verdere ontwikkeling van de BI-omgeving.\n* De mogelijkheid om met AI en nieuwe technologieën aan de slag te gaan.\n* Een informele werkomgeving met korte lijnen.\n\n**Sollicitatieprocedure**\n\nDe sollicitatieprocedure bestaat uit twee gesprekken. Tijdens het eerste gesprek maak je kennis met de verantwoordelijke voor digitalisering en een toekomstige collega, waarbij de nadruk ligt op de inhoud van de functie. Het tweede gesprek vindt onder andere plaats met een MT-lid en richt zich op de organisatie en wederzijdse verwachtingen.\n\nWil jij jouw Power BI-expertise combineren met de mogelijkheden van AI en daadwerkelijk invloed hebben op de verdere ontwikkeling van een BI-omgeving? Solliciteer dan direct!\n\n#HINets1\n\nSalaris: Tot €5.000,00 per maand\n\nArbeidsvoorwaarden:\n\n* Extra vakantiedagen\n* Pensioen\n* Telefoon van de zaak\n* Werk vanuit huis\n\nWerklocatie: Hybride werken in Limburg",
+      "company_industry": null,
+      "company_url": null,
+      "company_logo": null,
+      "company_url_direct": null,
+      "company_addresses": null,
+      "company_num_employees": null,
+      "company_revenue": null,
+      "company_description": null,
+      "skills": null,
+      "experience_range": null,
+      "company_rating": null,
+      "company_reviews_count": null,
+      "vacancy_count": null,
+      "work_from_home_type": null,
+      "url": "https://www.glassdoor.nl/job-listing/j?jl=1010342637217",
+      "description_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342637217",
+      "posting_source_url": "https://www.glassdoor.nl/job-listing/j?jl=1010342637217",
+      "posting_evidence": "Glassdoor search filtered by JobSpy hours_old=24; exact posting time not independently verified",
+      "freshness_hours_filter": 24,
+      "description_status": "retrieved"
+    },
+    "extracted": {
+      "required_skills": [
+        "Power BI",
+        "Dashboarding and reporting",
+        "Data analysis",
+        "AI affinity",
+        "Requirements gathering"
+      ],
+      "responsibilities": [
+        "Develop and optimise Power BI dashboards and reports",
+        "Translate business questions into analyses and visualisations",
+        "Build controls and alerts for anomalies",
+        "Contribute to a digital customer portal",
+        "Explore and apply AI for safe, question-driven data access",
+        "Collaborate with BI Engineer on data quality"
+      ],
+      "seniority": "unknown",
+      "salary": "Up to EUR 5,000 per month (up to EUR 65K/year)"
+    },
+    "deterministic": {
+      "score": 32.0,
+      "matched_keywords": [
+        "Power BI"
+      ],
+      "covered_required_skills": [
+        "Power BI"
+      ]
+    },
+    "semantic": {
+      "score": 45,
+      "rationale": "Candidate's Power BI, anomaly detection and LLM/RAG experience fit the dashboarding, signalling and AI-driven data access aspects (e.g. natural-language querying of data). Requirements are modest. However, the role is primarily front-end BI rather than DS/ML engineering, located in Limburg (far from Amsterdam, only one WFH day), and the Dutch posting implies Dutch proficiency.",
+      "gaps": [
+        "Role primarily BI front-end, not target DS/AI/ML role",
+        "Location Limburg with only 1 remote day/week; not preferred Amsterdam",
+        "Dutch proficiency likely required; unknown",
+        "Azure ecosystem experience not evidenced",
+        "Salary cap may be below candidate expectations (unknown)"
+      ]
+    },
+    "final_score": 37.2
+  }
+]
